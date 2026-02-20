@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Rami Lahmer Portfolio</title>
+    <meta name="description" content="Contactez Rami Lahmer pour discuter d'opportunités en école d'ingénieur ou pour toute question professionnelle">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">RL</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="index.html#experience">Expérience</a></li>
+                <li><a href="index.html#competences">Compétences</a></li>
+                <li><a href="contact.html" class="nav-cta active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+                <span class="separator">/</span>
+                <span>Contact</span>
+            </div>
+            <h1 class="page-title">Me Contacter</h1>
+            <p class="page-subtitle">N'hésitez pas à me contacter pour toute opportunité ou question</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-intro">
+                        <h2>Parlons ensemble</h2>
+                        <p>
+                            Je suis actuellement à la recherche d'opportunités pour poursuivre ma formation en école d'ingénieur. 
+                            N'hésitez pas à me contacter pour discuter de votre projet ou pour toute question.
+                        </p>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Email</h3>
+                                <a href="mailto:rami_lahmer@yahoo.fr">rami_lahmer@yahoo.fr</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Téléphone</h3>
+                                <a href="tel:+33766728173">07 66 72 81 73</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Localisation</h3>
+                                <p>Cergy, France</p>
+                                <p class="contact-note">Permis B - Véhicule personnel</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Disponibilité</h3>
+                                <p>En alternance chez Safran jusqu'en 08/2026</p>
+                                <p class="contact-note">Recherche d'école d'ingénieur pour la suite</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-connect">
+                        <h3>Réseaux sociaux</h3>
+                        <div class="social-links-large">
+                            <a href="https://www.linkedin.com/in/rami-lahmer/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="mailto:rami_lahmer@yahoo.fr" class="social-link" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email</span>
+                            </a>
+                            <a href="tel:+33766728173" class="social-link" aria-label="Téléphone">
+                                <i class="fas fa-phone"></i>
+                                <span>Téléphone</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="download-cv-box">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <h4>Mon CV complet</h4>
+                            <p>Téléchargez mon curriculum vitae au format PDF</p>
+                        </div>
+                        <button class="btn btn-primary" id="downloadCVContact">
+                            <i class="fas fa-download"></i> Télécharger
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <div class="form-header">
+                        <h2>Envoyer un message</h2>
+                        <p>Remplissez le formulaire ci-dessous et je vous répondrai dans les plus brefs délais</p>
+                    </div>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i> Nom complet *
+                            </label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required 
+                                placeholder="Votre nom et prénom"
+                                aria-required="true"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i> Adresse email *
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required 
+                                placeholder="votre.email@exemple.fr"
+                                aria-required="true"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">
+                                <i class="fas fa-phone"></i> Téléphone
+                            </label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                placeholder="06 XX XX XX XX"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="fas fa-tag"></i> Sujet *
+                            </label>
+                            <select id="subject" name="subject" required aria-required="true">
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="admission">Admission école d'ingénieur</option>
+                                <option value="alternance">Opportunité d'alternance</option>
+                                <option value="stage">Proposition de stage</option>
+                                <option value="projet">Collaboration sur un projet</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-comment"></i> Message *
+                            </label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="6" 
+                                required 
+                                placeholder="Décrivez votre demande ou votre message..."
+                                aria-required="true"
+                            ></textarea>
+                            <span class="char-count" id="charCount">0 / 500</span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input 
+                                    type="checkbox" 
+                                    id="privacy" 
+                                    name="privacy" 
+                                    required
+                                    aria-required="true"
+                                >
+                                <span class="checkbox-custom"></span>
+                                <span class="checkbox-text">
+                                    J'accepte que mes données soient utilisées pour me recontacter *
+                                </span>
+                            </label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane"></i> Envoyer le message
+                            </button>
+                            <button type="reset" class="btn btn-secondary">
+                                <i class="fas fa-undo"></i> Réinitialiser
+                            </button>
+                        </div>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+
+                    <div class="form-note">
+                        <i class="fas fa-info-circle"></i>
+                        <p>
+                            <strong>Note :</strong> Ce formulaire est actuellement en mode démonstration. 
+                            Pour me contacter directement, utilisez mon email : 
+                            <a href="mailto:rami_lahmer@yahoo.fr">rami_lahmer@yahoo.fr</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="contact-stats">
+        <div class="container">
+            <div class="stats-grid-small">
+                <div class="stat-item-small">
+                    <i class="fas fa-clock"></i>
+                    <h3>Temps de réponse</h3>
+                    <p>Sous 24-48h</p>
+                </div>
+                <div class="stat-item-small">
+                    <i class="fas fa-language"></i>
+                    <h3>Langues</h3>
+                    <p>FR (natif), EN (B1), ES (A2)</p>
+                </div>
+                <div class="stat-item-small">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Disponibilité</h3>
+                    <p>À partir de 09/2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Vous voulez en savoir plus ?</h2>
+                <p>Découvrez mon parcours, mes projets et mes compétences</p>
+                <div class="cta-buttons">
+                    <a href="index.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-arrow-left"></i> Retour à l'accueil
+                    </a>
+                    <a href="projets.html" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-folder-open"></i> Voir mes projets
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Rami Lahmer</h4>
+                    <p>Étudiant BUT GMP option SNRV<br>Apprenti chez Safran Electrical Power</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="index.html#experience">Expérience</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>
+                        <i class="fas fa-envelope"></i> rami_lahmer@yahoo.fr<br>
+                        <i class="fas fa-map-marker-alt"></i> Cergy, France<br>
+                        <i class="fas fa-phone"></i> 07 66 72 81 73
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Réseaux</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/rami-lahmer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:rami_lahmer@yahoo.fr" aria-label="Email" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+33766728173" aria-label="Téléphone" title="Téléphone">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rami Lahmer. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

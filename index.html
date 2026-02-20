@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rami Lahmer - Portfolio GMP SNRV</title>
+    <meta name="description" content="Portfolio de Rami Lahmer, étudiant BUT GMP option Simulation Numérique & Réalité Virtuelle, apprenti chez Safran Electrical Power">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">RL</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#projets-section">Projets</a></li>
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Nouvelle DA avec mosaïque) -->
+    <section class="hero-new" id="accueil">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: var(--spacing-2xl); align-items: center; min-height: 85vh; padding: var(--spacing-2xl) 0;">
+                
+                <!-- Partie Gauche : Texte -->
+                <div style="padding-right: var(--spacing-lg);">
+                    <p style="color: var(--primary-blue); font-size: 1rem; font-weight: 600; margin-bottom: var(--spacing-xs);">
+                        Bonjour, je suis
+                    </p>
+                    <h1 style="font-size: 3.5rem; font-weight: 800; color: var(--gray-900); margin-bottom: var(--spacing-xs); line-height: 1.1;">
+                        Rami
+                    </h1>
+                    <h1 style="font-size: 3.5rem; font-weight: 800; color: var(--primary-blue); margin-bottom: var(--spacing-lg); line-height: 1.1;">
+                        LAHMER
+                    </h1>
+                    
+                    <p style="color: var(--gray-700); font-size: 1.05rem; line-height: 1.8; text-align: justify; margin-bottom: var(--spacing-lg);">
+                        Actuellement en <strong>3ᵉ année de BUT Génie Mécanique et Productique</strong>, en alternance chez 
+                        <strong style="color: var(--primary-blue);">Safran Electrical & Power</strong>, je développe chaque jour mes compétences en 
+                        conception, industrialisation et amélioration de systèmes mécaniques.
+                    </p>
+                    
+                    <p style="color: var(--gray-700); font-size: 1.05rem; line-height: 1.8; text-align: justify; margin-bottom: var(--spacing-lg);">
+                        Passionné par l'innovation industrielle et les environnements techniques exigeants, j'aime transformer des 
+                        problématiques concrètes en solutions efficaces et durables. Mon parcours m'a permis d'allier rigueur 
+                        académique et expérience terrain, en m'adaptant à des contextes variés et à des projets à forte responsabilité.
+                    </p>
+                    
+                    <p style="color: var(--gray-700); font-size: 1.05rem; line-height: 1.8; text-align: justify; margin-bottom: var(--spacing-lg);">
+                        Aujourd'hui, je souhaite poursuivre cette dynamique en intégrant une <strong>école d'ingénieur à la rentrée 2026</strong> 
+                        afin de consolider mes compétences, approfondir mon expertise technique et relever de nouveaux défis ambitieux.
+                    </p>
+                    
+                    <!-- Logos entreprises/formations -->
+                    <div style="display: flex; flex-direction: column; gap: var(--spacing-md); margin-bottom: var(--spacing-xl);">
+                        <img src="images/logos/logo-uvsq-iut.jpg" 
+                             alt="UVSQ - IUT de Mantes" 
+                             style="max-width: 280px; height: auto;">
+                        <img src="images/logos/logo-but-gmp.jpg" 
+                             alt="BUT GMP" 
+                             style="max-width: 200px; height: auto;">
+                    </div>
+                    
+                    <!-- Boutons CTA -->
+                    <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap;">
+                        <a href="projets.html" class="btn btn-primary btn-lg">
+                            <i class="fas fa-folder-open"></i> Voir mes projets
+                        </a>
+                        <a href="#" class="btn btn-secondary btn-lg" id="downloadCV">
+                            <i class="fas fa-download"></i> Télécharger CV
+                        </a>
+                        <a href="https://www.linkedin.com/in/rami-lahmer/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg" style="background: #0077B5;">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                    
+                    <!-- Scroll indicator -->
+                    <div style="margin-top: var(--spacing-xl); text-align: center; color: var(--primary-blue); font-size: 0.875rem;">
+                        <i class="fas fa-chevron-down" style="animation: bounce 2s infinite;"></i>
+                        <p style="margin-top: 5px;">Scroll</p>
+                    </div>
+                </div>
+                
+                <!-- Partie Droite : Mosaïque d'images -->
+                <div style="position: relative;">
+                    <!-- Pattern de fond (cercles concentriques) -->
+                    <div style="position: absolute; inset: -50px; opacity: 0.05; background-image: radial-gradient(circle, var(--primary-blue) 2px, transparent 2px); background-size: 40px 40px; z-index: 0;"></div>
+                    
+                    <div style="position: relative; z-index: 1; display: grid; grid-template-areas: 'photo photo' 'alt1 alt2'; gap: var(--spacing-md);">
+                        
+                        <!-- Photo de profil (en haut, sur 2 colonnes) -->
+                        <div style="grid-area: photo; border-radius: 16px; overflow: hidden; box-shadow: 0 20px 40px rgba(0, 82, 204, 0.2); border: 4px solid white;">
+                            <img src="images/profile/photo-profil.jpg" 
+                                 alt="Rami Lahmer - Apprenti chez Safran" 
+                                 style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                        </div>
+                        
+                        <!-- Génératrice-démarreur DC Safran (en bas à gauche) -->
+                        <div style="grid-area: alt1; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-xl); position: relative; background: white; border: 3px solid white;">
+                            <img src="images/profile/alternateur-safran.jpg" 
+                                 alt="Génératrice-démarreur DC aéronautique" 
+                                 style="width: 100%; height: 100%; object-fit: cover;">
+                            <div style="position: absolute; bottom: 12px; left: 12px; right: 12px; background: rgba(255, 255, 255, 0.95); padding: 8px 12px; border-radius: 6px; backdrop-filter: blur(10px);">
+                                <p style="margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--gray-800); text-align: center;">
+                                    Génératrice-démarreur DC
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Image projet Kart (en bas à droite) -->
+                        <div style="grid-area: alt2; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-xl); position: relative; background: white; border: 3px solid white;">
+                            <img src="images/projets/kart/kart-main.jpg" 
+                                 alt="Projet Kart KZ - CAO 3DEXPERIENCE" 
+                                 style="width: 100%; height: 100%; object-fit: cover;">
+                            <div style="position: absolute; bottom: 12px; left: 12px; right: 12px; background: rgba(255, 255, 255, 0.95); padding: 8px 12px; border-radius: 6px; backdrop-filter: blur(10px);">
+                                <p style="margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--gray-800); text-align: center;">
+                                    Projet Kart KZ - CAO
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="stat-number">3</h3>
+                    <p class="stat-label">Expériences professionnelles</p>
+                    <p class="stat-detail">Safran + 2 jobs étudiants</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="stat-number">2</h3>
+                    <p class="stat-label">Projets GMP majeurs</p>
+                    <p class="stat-detail">Kart KZ, Robot marcheur</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="stat-number">8+</h3>
+                    <p class="stat-label">Logiciels maîtrisés</p>
+                    <p class="stat-detail">CAO, FAO, Méthodes</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="stat-number">4</h3>
+                    <p class="stat-label">Certifications</p>
+                    <p class="stat-detail">DUT, 3DEXPERIENCE, PIX, Hab. élec</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Preview Section -->
+    <section class="projects-preview" id="projets-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projets académiques</h2>
+                <p class="section-subtitle">Conception, simulation et réalisation de systèmes mécaniques innovants</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: Kart -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projets/kart/kart-main.jpg" alt="Kart KZ - Assemblage CAO" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <a href="projets.html#kart" class="btn btn-primary btn-sm">Voir détails</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-year">2025 - 2026</span>
+                        <span class="project-badge" style="background-color: var(--primary-blue); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.8rem; display: inline-block; margin-left: 8px;">
+                            <i class="fas fa-users"></i> Projet de groupe
+                        </span>
+                        <span class="project-badge" style="background-color: #FF9800; color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.8rem; display: inline-block; margin-left: 8px;">
+                            <i class="fas fa-hourglass-half"></i> En cours
+                        </span>
+                        <h3 class="project-title">Kart KZ – CAO & Simulation mécanique</h3>
+                        <p class="project-description">
+                            Conception d'un kart de compétition KZ et simulation cinématique/dynamique sur circuit. 
+                            <strong>Mon rôle :</strong> Modélisation surfacique (GSD, Image & Shape), simulation cinématique/dynamique et conception moteur rotatif.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">3DEXPERIENCE</span>
+                            <span class="tag">Image & Shape</span>
+                            <span class="tag">GSD</span>
+                            <span class="tag">Simulation</span>
+                            <span class="tag">Moteur rotatif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Robot marcheur -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projets/robot/robot-final-photo.jpg" alt="Robot Marcheurs 2025" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <a href="projets.html#robot" class="btn btn-primary btn-sm">Voir détails</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-year">2024 - 2025</span>
+                        <div class="project-badge success">
+                            <i class="fas fa-trophy"></i> Prix de fabrication
+                        </div>
+                        <h3 class="project-title">Robot Marcheurs 2025</h3>
+                        <p class="project-description">
+                            Conception et réalisation d'un <strong>robot marcheur quadrupède</strong> (4 pattes avant) équipé d'un 
+                            <strong>système de tir automatisé</strong>. <strong>🏆 Prix de fabrication</strong> obtenu au concours national 
+                            pour la qualité exceptionnelle de l'usinage et de la précision.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">3DEXPERIENCE</span>
+                            <span class="tag">Simulation cinématique</span>
+                            <span class="tag">Usinage CN</span>
+                            <span class="tag">Arduino</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="section-cta">
+                <a href="projets.html" class="btn btn-primary btn-lg">
+                    Voir tous les projets <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formation & Expérience Section (Nouvelle DA à 2 colonnes) -->
+    <section class="formation-experience-section" id="experience">
+        <div class="container">
+            <!-- Header avec badge -->
+            <div class="formation-experience-header">
+                <div class="section-badge">PARCOURS</div>
+                <h2 class="section-title">Formation & <span class="text-accent">Expérience</span></h2>
+            </div>
+
+            <!-- Grid 2 colonnes -->
+            <div class="formation-experience-grid">
+                
+                <!-- Colonne Gauche : FORMATION -->
+                <div class="formation-column">
+                    <h3 class="column-title">
+                        <i class="fas fa-graduation-cap"></i> Formation
+                    </h3>
+                    
+                    <!-- BUT GMP -->
+                    <div class="formation-item">
+                        <span class="status-badge en-cours">En cours</span>
+                        <div class="item-date">2023 - 2026</div>
+                        <h4 class="item-title">BUT Génie Mécanique et Productique (DUT obtenu)</h4>
+                        <p class="item-location">
+                            <i class="fas fa-university"></i>
+                            <strong>Université de Paris-Saclay, UVSQ, IUT de Mantes-en-Yvelines</strong>
+                        </p>
+                        <p class="item-description">
+                            Parcours simulation numérique et réalité virtuelle
+                        </p>
+                    </div>
+                    
+                    <!-- L1 PCSTI -->
+                    <div class="formation-item">
+                        <div class="item-date">2022 - 2023</div>
+                        <h4 class="item-title">L1 PCSTI</h4>
+                        <p class="item-location">
+                            <i class="fas fa-university"></i>
+                            <strong>CY Université - Neuville-sur-Oise</strong>
+                        </p>
+                        <p class="item-description">
+                            Physique-Chimie, Science de la Vie et de la Terre option ingénierie
+                        </p>
+                    </div>
+                    
+                    <!-- Bac -->
+                    <div class="formation-item">
+                        <div class="item-date">2021 - 2022</div>
+                        <h4 class="item-title">Baccalauréat Général mention Assez-Bien</h4>
+                        <p class="item-location">
+                            <i class="fas fa-school"></i>
+                            <strong>Lycée Paul-Émile Victor - Osny</strong>
+                        </p>
+                        <p class="item-description">
+                            Spécialités Mathématiques et Physique-Chimie
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Colonne Droite : EXPÉRIENCE -->
+                <div class="experience-column">
+                    <h3 class="column-title">
+                        <i class="fas fa-briefcase"></i> Expériences Professionnelles
+                    </h3>
+                    
+                    <!-- Safran -->
+                    <div class="experience-item">
+                        <span class="status-badge en-cours">En cours</span>
+                        <div class="item-date">Septembre 2024 - Aujourd'hui</div>
+                        <h4 class="item-title">Apprenti dessinateur/projeteur et technicien méthodes mécaniques</h4>
+                        <p class="item-location">
+                            <i class="fas fa-building"></i>
+                            <strong>Safran Electrical Power</strong>
+                        </p>
+                        <ul class="item-tasks">
+                            <li>Réalisation de modèles CAO, mises en plan et dossiers techniques</li>
+                            <li>Suivi de fabrication et mise au point d'outils en atelier</li>
+                            <li>Utilisation de CATIA V5, 3DEXPERIENCE et SAP</li>
+                            <li>Collaboration avec production, méthodes et qualité</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Leclerc Job étudiant -->
+                    <div class="experience-item">
+                        <div class="item-date">Septembre 2023 - Juin 2024</div>
+                        <h4 class="item-title">Équipier polyvalent - Assistant chef de rayon</h4>
+                        <p class="item-location">
+                            <i class="fas fa-shopping-cart"></i>
+                            <strong>Leclerc - Saint-Ouen-l'Aumône</strong>
+                        </p>
+                        <ul class="item-tasks">
+                            <li>Mise en rayon et agencement des produits</li>
+                            <li>Contrôle des dates de consommation (DLC/DLUO)</li>
+                            <li>Gestion des stocks et approvisionnement des rayons</li>
+                            <li>Participation aux inventaires et comptages</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Leclerc Drive (été) -->
+                    <div class="experience-item">
+                        <div class="item-date">Juin 2023 - Août 2023</div>
+                        <h4 class="item-title">Équipier polyvalent - Préparateur de commande</h4>
+                        <p class="item-location">
+                            <i class="fas fa-shopping-cart"></i>
+                            <strong>Leclerc Drive - Saint-Ouen-l'Aumône</strong>
+                        </p>
+                        <ul class="item-tasks">
+                            <li>Préparation des commandes clients (picking, conditionnement)</li>
+                            <li>Gestion des stocks et contrôle qualité des produits</li>
+                            <li>Formation des nouveaux employés aux procédures drive</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="competences">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Compétences techniques</h2>
+                <p class="section-subtitle">Logiciels, méthodes et savoir-faire industriels</p>
+            </div>
+            <div class="skills-grid">
+                <!-- CAO/DAO -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-cube"></i>
+                        <h3>CAO / DAO</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">CATIA V5</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">3DEXPERIENCE</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <p class="skill-details">Part Design, Mechanical Systems Design, Generative Shape Design, Mechanical Systems Experience, Drafting</p>
+                    </div>
+                </div>
+
+                <!-- FAO -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-cogs"></i>
+                        <h3>FAO</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Std Mill-Turn Machining</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Milling Machining</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Prismatic Machining</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulation Cinématique et Dynamique -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3>Simulation Cinématique et Dynamique</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">3DEXPERIENCE : Mechanical Systems Experience</span>
+                        </div>
+                        <p class="skill-details">Analyse cinématique, simulations dynamiques, validation de mécanismes</p>
+                    </div>
+                </div>
+
+                <!-- Calculs structures -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-calculator"></i>
+                        <h3>Résistance des matériaux</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Linear Structural Validation</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Generative Structural Analysis</span>
+                        </div>
+                        <p class="skill-details">Analyses structurelles, contraintes, déformations</p>
+                    </div>
+                </div>
+
+                <!-- Production Méthodes -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-industry"></i>
+                        <h3>Production & Méthodes</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-tags">
+                            <span class="skill-tag">Tournage</span>
+                            <span class="skill-tag">Fraisage</span>
+                            <span class="skill-tag">CN</span>
+                            <span class="skill-tag">Conventionnel</span>
+                            <span class="skill-tag">Soudage</span>
+                            <span class="skill-tag">Découpe laser</span>
+                            <span class="skill-tag">Impression 3D</span>
+                        </div>
+                        <p class="skill-details">Stratasys, Raise3D, Creality</p>
+                    </div>
+                </div>
+
+                <!-- Métrologie -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-ruler-combined"></i>
+                        <h3>Métrologie</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Contrôle dimensionnel et géométrique</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Gamme de contrôle</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Colonne de mesure</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MMT (Calypso)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Informatique -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-laptop"></i>
+                        <h3>Outils informatiques</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;">
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: white; border: 1px solid #e0e0e0; border-radius: 8px;">
+                                <img src="images/logos/office-logo.png" alt="Pack Office" style="height: 32px;">
+                                <span style="font-weight: 500;">Pack Office</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: white; border: 1px solid #e0e0e0; border-radius: 8px;">
+                                <img src="images/logos/sap-logo.png" alt="SAP" style="height: 32px;">
+                                <span style="font-weight: 500;">SAP</span>
+                            </div>
+                            <span class="skill-tag">Arduino</span>
+                            <span class="skill-tag">Granta EDUPACK</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Montage vidéo -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-video"></i>
+                        <h3>Montages vidéos</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-tags">
+                            <span class="skill-tag">Final Cut Pro</span>
+                            <span class="skill-tag">CapCut</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Langues -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-language"></i>
+                        <h3>Langues</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Français</span>
+                            <span class="skill-level">Natif</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Anglais</span>
+                            <span class="skill-level">B1 (TOEIC en cours)</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Espagnol</span>
+                            <span class="skill-level">A2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications & Atouts</h2>
+                <p class="section-subtitle">Qualifications professionnelles et compétences reconnues</p>
+            </div>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <img src="images/logos/logo-but-gmp-cert.png" alt="DUT GMP" class="cert-logo">
+                    <h3 class="cert-title">DUT Génie Mécanique et Productique</h3>
+                    <p class="cert-subtitle">Parcours Simulation Numérique et Réalité Virtuelle</p>
+                    <p class="cert-issuer">Université de Paris-Saclay, UVSQ</p>
+                    <span class="cert-status acquired">Obtenu</span>
+                </div>
+
+                <div class="cert-card">
+                    <img src="images/logos/logo-but-gmp-cert.png" alt="BUT GMP" class="cert-logo">
+                    <h3 class="cert-title">BUT Génie Mécanique et Productique</h3>
+                    <p class="cert-subtitle">Parcours Simulation Numérique et Réalité Virtuelle</p>
+                    <p class="cert-issuer">Université de Paris-Saclay, UVSQ</p>
+                    <span class="cert-status pending">En cours</span>
+                </div>
+
+                <div class="cert-card">
+                    <img src="images/logos/certification-3dexperience.png" alt="Certification 3DEXPERIENCE" class="cert-logo">
+                    <h3 class="cert-title">Certified 3DEXPERIENCE</h3>
+                    <p class="cert-subtitle">Mechanical Designer Associate</p>
+                    <p class="cert-issuer">Dassault Systèmes</p>
+                    <span class="cert-status acquired">Acquis</span>
+                </div>
+
+                <div class="cert-card">
+                    <img src="images/logos/certification-pix.png" alt="Certification PIX" class="cert-logo">
+                    <h3 class="cert-title">Certification PIX</h3>
+                    <p class="cert-subtitle">Compétences numériques</p>
+                    <p class="cert-issuer">PIX</p>
+                    <span class="cert-status acquired">Acquis</span>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="cert-title">Habilitation électrique</h3>
+                    <p class="cert-subtitle">B0, H0, H0V</p>
+                    <p class="cert-issuer">Certification sécurité</p>
+                    <span class="cert-status acquired">Acquis</span>
+                </div>
+
+                <div class="cert-card">
+                    <img src="images/logos/certification-toeic.png" alt="TOEIC" class="cert-logo">
+                    <h3 class="cert-title">TOEIC</h3>
+                    <p class="cert-subtitle">Test d'anglais professionnel</p>
+                    <p class="cert-issuer">ETS Global</p>
+                    <span class="cert-status pending">En cours</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Skills & Interests -->
+    <section class="interests">
+        <div class="container">
+            <div class="interests-wrapper">
+                <div class="interests-column">
+                    <h3><i class="fas fa-lightbulb"></i> Savoir-être</h3>
+                    <div class="interest-tags">
+                        <span class="interest-tag">Curieux</span>
+                        <span class="interest-tag">Adaptabilité</span>
+                        <span class="interest-tag">Sociable</span>
+                        <span class="interest-tag">Rigueur</span>
+                        <span class="interest-tag">Esprit d'équipe</span>
+                    </div>
+                </div>
+                <div class="interests-column">
+                    <h3><i class="fas fa-heart"></i> Centres d'intérêt</h3>
+                    <div class="interest-tags">
+                        <span class="interest-tag">Mécanique</span>
+                        <span class="interest-tag">Création de contenu</span>
+                        <span class="interest-tag">Sport</span>
+                        <span class="interest-tag">Échecs</span>
+                        <span class="interest-tag">Bivouac montagne</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Intéressé par mon profil ?</h2>
+                <p>Je suis à la recherche d'opportunités pour poursuivre ma formation en école d'ingénieur</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-envelope"></i> Me contacter
+                    </a>
+                    <a href="#" class="btn btn-secondary btn-lg" id="downloadCVFooter">
+                        <i class="fas fa-download"></i> Télécharger mon CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Rami Lahmer</h4>
+                    <p>Étudiant BUT GMP option SNRV<br>Apprenti chez Safran Electrical Power</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="#experience">Expérience</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>
+                        <i class="fas fa-envelope"></i> rami_lahmer@yahoo.fr<br>
+                        <i class="fas fa-map-marker-alt"></i> Cergy, France<br>
+                        <i class="fas fa-phone"></i> 07 66 72 81 73
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Réseaux</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/rami-lahmer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:rami_lahmer@yahoo.fr" aria-label="Email" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+33766728173" aria-label="Téléphone" title="Téléphone">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rami Lahmer. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

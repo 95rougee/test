@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://votre-domaine.com/sitemap.xml
+
+# Règles spécifiques
+Disallow: /css/
+Disallow: /js/
+Disallow: /.git/
+
+# Crawl-delay (optionnel)
+Crawl-delay: 5

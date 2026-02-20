@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets - Rami Lahmer Portfolio</title>
+    <meta name="description" content="Découvrez les projets de conception mécanique, simulation et CAO de Rami Lahmer : Kart KZ et Robot marcheur">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">RL</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html" class="active">Projets</a></li>
+                <li><a href="index.html#experience">Expérience</a></li>
+                <li><a href="index.html#competences">Compétences</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+                <span class="separator">/</span>
+                <span>Projets</span>
+            </div>
+            <h1 class="page-title">Mes Projets</h1>
+            <p class="page-subtitle">Conception mécanique, simulation numérique et réalisation</p>
+        </div>
+    </section>
+
+    <!-- Project 1: Kart -->
+    <section class="project-detail" id="kart">
+        <div class="container">
+            <div class="project-detail-wrapper">
+                <div class="project-detail-header">
+                    <div class="project-meta">
+                        <span class="project-year"><i class="fas fa-calendar"></i> 2025 - 2026</span>
+                        <span class="project-type"><i class="fas fa-tag"></i> Projet de groupe - 3ème année BUT GMP</span>
+                        <span class="cert-status pending" style="margin-left: 10px; background: #FF9800; color: white; padding: 0.35rem 0.85rem; border-radius: 6px; font-size: 0.875rem; font-weight: 600;">
+                            <i class="fas fa-hourglass-half"></i> En cours
+                        </span>
+                    </div>
+                    <div style="background: var(--gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: 8px; margin-bottom: var(--spacing-md); display: inline-block;">
+                        <i class="fas fa-users" style="color: var(--primary-blue);"></i> 
+                        <strong>Équipe :</strong> Rémi Prud'homme, Ayoub Ismaili, Rami Lahmer, Timéo Pincebourde
+                    </div>
+                    <h2 class="project-detail-title">Kart KZ – CAO & Simulation mécanique</h2>
+                    <p class="project-detail-intro">
+                        Conception complète d'un kart de compétition KZ et simulation cinématique/dynamique sur circuit, 
+                        intégrant modélisation CAO, analyses mécaniques (contraintes, déformations) et optimisation du design.
+                    </p>
+                    
+                    <!-- Mon Rôle dans le projet -->
+                    <div style="background: linear-gradient(135deg, #0052CC, #003D99); color: white; padding: var(--spacing-lg); border-radius: 12px; margin-top: var(--spacing-md); box-shadow: var(--shadow-lg);">
+                        <h3 style="color: white; display: flex; align-items: center; gap: 10px; margin-bottom: var(--spacing-md); font-size: 1.5rem;">
+                            <i class="fas fa-user-check"></i> Mon Rôle : Rami Lahmer
+                        </h3>
+                        <div style="background: rgba(255, 255, 255, 0.1); padding: var(--spacing-md); border-radius: 8px; backdrop-filter: blur(10px);">
+                            <p style="font-size: 1rem; margin-bottom: var(--spacing-md); font-weight: 500;">
+                                <strong style="color: #FFF;">Responsable :</strong> Conception Surfacique, Simulations & Motorisation
+                            </p>
+                            <h4 style="color: #BBE5FF; margin-bottom: var(--spacing-sm); font-size: 1.1rem;">
+                                <i class="fas fa-tasks"></i> Responsabilités Principales :
+                            </h4>
+                            <ul style="list-style: none; padding-left: 0;">
+                                <li style="margin-bottom: var(--spacing-xs); display: flex; align-items: flex-start; gap: 10px;">
+                                    <i class="fas fa-check-circle" style="color: #4CAF50; margin-top: 4px; flex-shrink: 0;"></i>
+                                    <span>Modélisation surfacique complexe en <strong>Generative Shape Design (GSD)</strong></span>
+                                </li>
+                                <li style="margin-bottom: var(--spacing-xs); display: flex; align-items: flex-start; gap: 10px;">
+                                    <i class="fas fa-check-circle" style="color: #4CAF50; margin-top: 4px; flex-shrink: 0;"></i>
+                                    <span>Création des <strong>filaires 3D</strong> (courbes guides et profils)</span>
+                                </li>
+                                <li style="margin-bottom: var(--spacing-xs); display: flex; align-items: flex-start; gap: 10px;">
+                                    <i class="fas fa-check-circle" style="color: #4CAF50; margin-top: 4px; flex-shrink: 0;"></i>
+                                    <span>Génération des <strong>surfaces primaires</strong> et assemblage des surfaces élémentaires</span>
+                                </li>
+                                <li style="margin-bottom: var(--spacing-xs); display: flex; align-items: flex-start; gap: 10px;">
+                                    <i class="fas fa-check-circle" style="color: #4CAF50; margin-top: 4px; flex-shrink: 0;"></i>
+                                    <span><strong>Analyse de courbure</strong> pour valider l'esthétique et la qualité surfacique</span>
+                                </li>
+                                <li style="margin-bottom: var(--spacing-xs); display: flex; align-items: flex-start; gap: 10px;">
+                                    <i class="fas fa-check-circle" style="color: #4CAF50; margin-top: 4px; flex-shrink: 0;"></i>
+                                    <span><strong>Simulation cinématique et dynamique</strong> du système mécanique</span>
+                                </li>
+                                <li style="margin-bottom: 0; display: flex; align-items: flex-start; gap: 10px;">
+                                    <i class="fas fa-check-circle" style="color: #4CAF50; margin-top: 4px; flex-shrink: 0;"></i>
+                                    <span>Conception du <strong>moteur rotatif</strong> et assemblage</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div style="margin-top: var(--spacing-md); padding: var(--spacing-sm); background: rgba(255, 255, 255, 0.15); border-radius: 6px; border-left: 4px solid #4CAF50;">
+                            <p style="margin: 0; font-size: 0.95rem;">
+                                <i class="fas fa-lightbulb" style="color: #FFD700;"></i> 
+                                <strong>Modules spécialisés :</strong> Image and Shape, Mechanical Systems Experience, Assembly Design
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-detail-media">
+                    <div class="media-grid">
+                        <div style="grid-column: 1 / -1; position: relative; overflow: hidden; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
+                            <img src="images/projets/kart/kart-main.jpg" 
+                                 alt="Kart KZ - Assemblage CAO complet 3DEXPERIENCE" 
+                                 style="width: 100%; height: auto; display: block;">
+                            <div style="position: absolute; bottom: 15px; left: 15px; background: rgba(0, 82, 204, 0.9); color: white; padding: 8px 16px; border-radius: 6px; font-size: 14px; font-weight: 600;">
+                                <i class="fas fa-cube"></i> Modèle CAO 3DEXPERIENCE
+                            </div>
+                        </div>
+                        <div class="media-placeholder">
+                            <i class="fas fa-drafting-compass"></i>
+                            <p>Vue CAO détaillée<br><small>Châssis ou pièces</small></p>
+                            <span class="media-label">À ajouter</span>
+                        </div>
+                        <div class="media-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                            <p>Résultats simulation</p>
+                            <span class="media-label">À ajouter</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-detail-content">
+                    <div class="project-section">
+                        <h3><i class="fas fa-bullseye"></i> Objectifs du projet</h3>
+                        <ul class="project-list">
+                            <li>Concevoir un kart de compétition respectant les contraintes réglementaires</li>
+                            <li>Réaliser la modélisation 3D complète (châssis, train roulant, direction)</li>
+                            <li>Effectuer des simulations cinématiques et dynamiques sur circuit</li>
+                            <li>Analyser les contraintes mécaniques et déformations sous charge</li>
+                            <li>Optimiser le design pour maximiser les performances</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3><i class="fas fa-cogs"></i> Outils et technologies utilisés</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag"><i class="fas fa-cube"></i> 3DEXPERIENCE</span>
+                            <span class="tech-tag"><i class="fas fa-image"></i> Image and Shape</span>
+                            <span class="tech-tag"><i class="fas fa-bezier-curve"></i> Generative Shape Design</span>
+                            <span class="tech-tag"><i class="fas fa-calculator"></i> Simulation cinématique</span>
+                            <span class="tech-tag"><i class="fas fa-chart-area"></i> Simulation dynamique</span>
+                            <span class="tech-tag"><i class="fas fa-project-diagram"></i> Part Design</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3><i class="fas fa-tasks"></i> Réalisations techniques</h3>
+                        <div class="achievements-grid">
+                            <div class="achievement-item">
+                                <i class="fas fa-cube"></i>
+                                <h4>Modélisation CAO</h4>
+                                <p>Conception 3D complète du kart avec assemblages complexes et liaisons cinématiques</p>
+                            </div>
+                            <div class="achievement-item">
+                                <i class="fas fa-route"></i>
+                                <h4>Simulation sur circuit</h4>
+                                <p>Analyse du comportement dynamique en virage, accélération et freinage</p>
+                            </div>
+                            <div class="achievement-item">
+                                <i class="fas fa-weight-hanging"></i>
+                                <h4>Calcul de contraintes</h4>
+                                <p>Étude RDM pour validation structurelle du châssis</p>
+                            </div>
+                            <div class="achievement-item">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <h4>Optimisation</h4>
+                                <p>Amélioration du rapport poids/performance et de l'ergonomie pilote</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nouvelle section : Conception Tubulaire -->
+                    <div class="project-section">
+                        <h3><i class="fas fa-project-diagram"></i> Conception Tubulaire - Châssis</h3>
+                        <p style="color: var(--gray-600); margin-bottom: var(--spacing-md);">
+                            Le châssis du kart a été conçu en <strong>structure tubulaire</strong> pour optimiser le rapport rigidité/poids.
+                        </p>
+                        <img src="images/projets/kart/chassis-tubulaire.jpg" 
+                             alt="Châssis tubulaire du Kart KZ" 
+                             style="width: 100%; max-width: 800px; margin: 0 auto; display: block; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                        <div style="margin-top: var(--spacing-md); background: var(--gray-100); padding: var(--spacing-md); border-radius: 8px;">
+                            <p style="color: var(--gray-700);">
+                                <strong>Caractéristiques techniques :</strong><br>
+                                • Structure en tubes acier haute résistance<br>
+                                • Assemblage soudé avec validation RDM<br>
+                                • Optimisation des points de fixation train avant/arrière<br>
+                                • Support pilote de 100 kg minimum
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Nouvelle section : Assemblages Techniques -->
+                    <div class="project-section">
+                        <h3><i class="fas fa-cogs"></i> Assemblages Techniques</h3>
+                        <p style="color: var(--gray-600); margin-bottom: var(--spacing-lg);">
+                            Conception et modélisation des sous-ensembles critiques du kart KZ.
+                        </p>
+                        
+                        <!-- Châssis tubulaire -->
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 12px; box-shadow: var(--shadow-md); margin-bottom: var(--spacing-lg);">
+                            <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-project-diagram"></i> Châssis Tubulaire
+                            </h4>
+                            <div style="text-align: center;">
+                                <img src="images/projets/kart/chassis-tubulaire.jpg" 
+                                     alt="Châssis tubulaire du Kart KZ" 
+                                     style="width: 100%; max-width: 800px; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.95rem; margin-top: var(--spacing-md); text-align: center;">
+                                Structure tubulaire en acier haute résistance - Optimisation rigidité/poids
+                            </p>
+                        </div>
+                        
+                        <!-- Train avant et Colonne de direction -->
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+                            <div style="background: white; padding: var(--spacing-md); border-radius: 12px; box-shadow: var(--shadow-md);">
+                                <img src="images/projets/kart/train-avant.jpg" 
+                                     alt="Train avant du Kart KZ" 
+                                     style="width: 100%; border-radius: 8px; margin-bottom: var(--spacing-sm);">
+                                <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-xs);">
+                                    <i class="fas fa-cog"></i> Train Avant
+                                </h4>
+                                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                    Système de suspension avant avec double triangulation, fusées, rotules et roues
+                                </p>
+                            </div>
+                            <div style="background: white; padding: var(--spacing-md); border-radius: 12px; box-shadow: var(--shadow-md);">
+                                <img src="images/projets/kart/colonne-direction.jpg" 
+                                     alt="Colonne de direction" 
+                                     style="width: 100%; border-radius: 8px; margin-bottom: var(--spacing-sm);">
+                                <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-xs);">
+                                    <i class="fas fa-steering-wheel"></i> Colonne de Direction
+                                </h4>
+                                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                    Système complet de direction : volant, colonne télescopique, rotules et crémaillère
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Moteur et Échappement -->
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+                            <div style="background: white; padding: var(--spacing-md); border-radius: 12px; box-shadow: var(--shadow-md);">
+                                <img src="images/projets/kart/moteur-assemblage-complet.jpg" 
+                                     alt="Moteur - Assemblage complet" 
+                                     style="width: 100%; border-radius: 8px; margin-bottom: var(--spacing-sm);">
+                                <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-xs);">
+                                    <i class="fas fa-engine"></i> Moteur - Assemblage Complet
+                                </h4>
+                                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                    Assemblage complet du moteur avec tous les composants (carter, cylindre, culasse)
+                                </p>
+                            </div>
+                            <div style="background: white; padding: var(--spacing-md); border-radius: 12px; box-shadow: var(--shadow-md);">
+                                <img src="images/projets/kart/moteur-rotor-detail.jpg" 
+                                     alt="Rotor du moteur" 
+                                     style="width: 100%; border-radius: 8px; margin-bottom: var(--spacing-sm);">
+                                <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-xs);">
+                                    <i class="fas fa-cog"></i> Rotor du Moteur
+                                </h4>
+                                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                    Rotor complet avec vilebrequin, bielle et piston pour la cinématique moteur
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Échappement et Train arrière -->
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+                            <div style="background: white; padding: var(--spacing-md); border-radius: 12px; box-shadow: var(--shadow-md);">
+                                <img src="images/projets/kart/echappement-eclate.jpg" 
+                                     alt="Échappement - Vue éclatée" 
+                                     style="width: 100%; border-radius: 8px; margin-bottom: var(--spacing-sm);">
+                                <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-xs);">
+                                    <i class="fas fa-tools"></i> Échappement - Vue Éclatée
+                                </h4>
+                                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                    Système d'échappement avec tube principal, collecteur, silencieux et fixations
+                                </p>
+                            </div>
+                            <div style="background: white; padding: var(--spacing-md); border-radius: 12px; box-shadow: var(--shadow-md);">
+                                <img src="images/projets/kart/train-arriere.jpg" 
+                                     alt="Train arrière" 
+                                     style="width: 100%; border-radius: 8px; margin-bottom: var(--spacing-sm);">
+                                <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-xs);">
+                                    <i class="fas fa-cog"></i> Train Arrière
+                                </h4>
+                                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                    Essieu rigide avec moyeux, roues, disques de frein et système de transmission
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Moteur -->
+                    <div class="project-section">
+                        <h3><i class="fas fa-engine"></i> Moteur</h3>
+                        <p style="color: var(--gray-600); margin-bottom: var(--spacing-lg);">
+                            Conception et modélisation du moteur rotatif du kart KZ.
+                        </p>
+                        
+                        <!-- Assemblage moteur complet -->
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 12px; box-shadow: var(--shadow-md); margin-bottom: var(--spacing-lg);">
+                            <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-cogs"></i> Assemblage Moteur
+                            </h4>
+                            <div style="text-align: center;">
+                                <img src="images/projets/kart/moteur-assemblage-complet.jpg" 
+                                     alt="Assemblage complet du moteur rotatif" 
+                                     style="width: 100%; max-width: 700px; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.95rem; margin-top: var(--spacing-md); text-align: center;">
+                                Vue d'ensemble du moteur rotatif avec carter et filtre à air
+                            </p>
+                        </div>
+                        
+                        <!-- Rotor détaillé -->
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 12px; box-shadow: var(--shadow-md);">
+                            <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-circle-notch"></i> Rotor - Détails Techniques
+                            </h4>
+                            <div style="text-align: center;">
+                                <img src="images/projets/kart/moteur-rotor-detail.jpg" 
+                                     alt="Rotor du moteur - Vue détaillée avec nomenclature" 
+                                     style="width: 100%; max-width: 900px; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.95rem; margin-top: var(--spacing-md); text-align: center;">
+                                Nomenclature complète du rotor : assemblage A.1, engrenages, arbres, roulements et liaisons mécaniques
+                            </p>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #E3F2FD, #BBDEFB); padding: var(--spacing-lg); border-radius: 8px; margin-top: var(--spacing-lg);">
+                            <h5 style="color: var(--primary-blue); margin-bottom: var(--spacing-sm); font-weight: 700;">
+                                <i class="fas fa-check-circle"></i> Caractéristiques du moteur rotatif
+                            </h5>
+                            <ul style="color: var(--gray-700); font-size: 0.95rem; margin: 0; padding-left: var(--spacing-lg); line-height: 1.8;">
+                                <li><strong>Type</strong> : Moteur rotatif (Wankel) avec rotor triangulaire</li>
+                                <li><strong>Assemblage</strong> : Carter, rotor, engrenages planétaires et stationnaires</li>
+                                <li><strong>Liaisons</strong> : Roulements cylindriques ISO 15 RCR et pivots</li>
+                                <li><strong>Transmission</strong> : Arbre excentrique et joint spi</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Nouvelle section : Surfacique GSD -->
+                    <div class="project-section">
+                        <h3><i class="fas fa-bezier-curve"></i> Conception Surfacique - Generative Shape Design</h3>
+                        <p style="color: var(--gray-600); margin-bottom: var(--spacing-md);">
+                            Modélisation surfacique complexe avec <strong>Generative Shape Design (GSD)</strong> pour créer des pièces techniques avec contrôle précis de la courbure.
+                        </p>
+                        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+                            <img src="images/projets/kart/piece-surfacique.jpg" 
+                                 alt="Pièce surfacique GSD" 
+                                 style="width: 100%; max-width: 700px; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                            <p style="text-align: center; margin-top: var(--spacing-md); color: var(--gray-700); font-size: 1rem;">
+                                <strong>Pièce surfacique</strong> - Modélisation 3D filaire et surfaces élémentaires
+                            </p>
+                        </div>
+                        <div style="background: linear-gradient(135deg, #E3F2FD, #BBDEFB); padding: var(--spacing-lg); border-radius: 12px; border-left: 4px solid var(--primary-blue);">
+                            <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-info-circle"></i> Analyse de courbure
+                            </h4>
+                            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--spacing-md); align-items: center;">
+                                <img src="images/projets/kart/analyse-courbure-piece.jpg" 
+                                     alt="Analyse de courbure colorée" 
+                                     style="width: 100%; border-radius: 8px;">
+                                <img src="images/projets/kart/tableau-analyse-courbure.jpg" 
+                                     alt="Tableau de valeurs de courbure" 
+                                     style="width: 100%; border-radius: 8px;">
+                            </div>
+                            <p style="margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem;">
+                                <strong>Validation de la qualité surfacique</strong> par analyse de courbure<br>
+                                L'analyse colorimétrique confirme la continuité G2 (courbure) des surfaces raccordées.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Nouvelle section : Image and Shape -->
+                    <div class="project-section">
+                        <h3><i class="fas fa-image"></i> Conception Image and Shape - Siège Ergonomique</h3>
+                        <p style="color: var(--gray-600); margin-bottom: var(--spacing-md);">
+                            Utilisation du module <strong>Image and Shape</strong> de 3DEXPERIENCE pour créer le siège ergonomique avec des formes organiques adaptées à l'anatomie humaine.
+                        </p>
+                        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+                            <img src="images/projets/kart/siege-image-shape.jpg" 
+                                 alt="Siège ergonomique - Image and Shape" 
+                                 style="width: 100%; max-width: 700px; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                            <p style="text-align: center; margin-top: var(--spacing-md); color: var(--gray-700); font-size: 1rem;">
+                                <strong>Siège ergonomique</strong> - Modélisation par Image and Shape
+                            </p>
+                        </div>
+                        <div style="background: linear-gradient(135deg, #E8F5E9, #C8E6C9); padding: var(--spacing-lg); border-radius: 12px; border-left: 4px solid #4CAF50;">
+                            <h4 style="color: #2E7D32; margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-check-circle"></i> Fonctionnalités Image and Shape utilisées
+                            </h4>
+                            <p style="color: var(--gray-700); font-size: 0.95rem;">
+                                • <strong>Import de courbes</strong> depuis photos/scans pour créer des profils organiques<br>
+                                • <strong>Lissage et raccordement</strong> des surfaces pour un confort optimal<br>
+                                • <strong>Validation ergonomique</strong> du point de contact dos/bassin
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Simulations Cinématiques -->
+                    <div class="project-section">
+                        <h3><i class="fas fa-play-circle"></i> Simulations Cinématiques</h3>
+                        <p style="color: var(--gray-700); margin-bottom: var(--spacing-lg);">
+                            Simulations cinématiques réalisées dans <strong>3DEXPERIENCE</strong> pour valider le comportement dynamique du kart et de ses composants.
+                        </p>
+                        
+                        <!-- Vidéo 1 : Cinématique rotor moteur -->
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 12px; box-shadow: var(--shadow-md); margin-bottom: var(--spacing-lg);">
+                            <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-cog"></i> Cinématique du Rotor du Moteur
+                            </h4>
+                            <div style="position: relative; width: 100%; max-width: 900px; margin: 0 auto;">
+                                <video controls playsinline webkit-playsinline style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                                    <source src="videos/kart-cinematique-rotor-moteur.mp4" type="video/mp4">
+                                    Votre navigateur ne supporte pas la lecture de vidéos HTML5.
+                                </video>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.95rem; margin-top: var(--spacing-md); text-align: center;">
+                                Animation du rotor du moteur rotatif - Validation du mouvement de rotation et des liaisons mécaniques
+                            </p>
+                        </div>
+                        
+                        <!-- Vidéo 2 : Cinématique générale -->
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 12px; box-shadow: var(--shadow-md);">
+                            <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-car-side"></i> Cinématique Générale du Kart
+                            </h4>
+                            <div style="position: relative; width: 100%; max-width: 900px; margin: 0 auto;">
+                                <video controls playsinline webkit-playsinline style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                                    <source src="videos/kart-cinematique-generale.mp4" type="video/mp4">
+                                    Votre navigateur ne supporte pas la lecture de vidéos HTML5.
+                                </video>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.95rem; margin-top: var(--spacing-md); text-align: center;">
+                                Simulation cinématique complète du kart en mouvement - Validation du système de direction, suspension et transmission
+                            </p>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #E3F2FD, #BBDEFB); padding: var(--spacing-lg); border-radius: 8px; margin-top: var(--spacing-lg);">
+                            <h5 style="color: var(--primary-blue); margin-bottom: var(--spacing-sm); font-weight: 700;">
+                                <i class="fas fa-check-circle"></i> Résultats des simulations cinématiques
+                            </h5>
+                            <ul style="color: var(--gray-700); font-size: 0.95rem; margin: 0; padding-left: var(--spacing-lg); line-height: 1.8;">
+                                <li><strong>Rotor moteur</strong> : rotation fluide sans collision, validation des liaisons pivot</li>
+                                <li><strong>Cinématique générale</strong> : comportement réaliste du kart en mouvement</li>
+                                <li><strong>Système de direction</strong> : débattement correct et absence d'interférences</li>
+                                <li><strong>Trains roulants</strong> : suspension et transmission fonctionnelles</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3><i class="fas fa-trophy"></i> Résultats et Validation</h3>
+                        <div class="results-box">
+                            <p>
+                                Le projet Kart KZ a permis de valider la conception complète d'un kart performant et conforme aux exigences mécaniques. 
+                                Les simulations ont confirmé la tenue structurelle du châssis tubulaire et l'optimisation des pièces surfaciques 
+                                pour améliorer l'ergonomie et le comportement dynamique en piste.
+                            </p>
+                            <p style="margin-top: var(--spacing-md);">
+                                <strong>Points clés validés :</strong><br>
+                                ✅ <strong>Châssis tubulaire</strong> supportant 100 kg avec validation RDM<br>
+                                ✅ <strong>Train avant</strong> avec suspension double triangulation et rotules<br>
+                                ✅ <strong>Train arrière</strong> avec essieu rigide et système de transmission<br>
+                                ✅ <strong>Colonne de direction</strong> télescopique avec crémaillère<br>
+                                ✅ <strong>Échappement</strong> complet avec collecteur et silencieux<br>
+                                ✅ <strong>Siège ergonomique</strong> modélisé en Image and Shape<br>
+                                ✅ <strong>Analyses de courbure</strong> conformes (continuité G2)<br>
+                                ✅ <strong>Coût global</strong> respectant le cahier des charges (< 10 000 €)
+                            </p>
+                            <p class="result-note">
+                                <i class="fas fa-lightbulb"></i> 
+                                Ce projet démontre la maîtrise complète de la chaîne de conception CAO : 
+                                esquisse technique, modélisation Part Design, surfacique avancée (GSD + Image and Shape), 
+                                conception tubulaire, assemblages complexes (trains roulants, direction, échappement) et validation numérique.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="project-separator"></div>
+
+    <!-- Project 2: Robot marcheur -->
+    <section class="project-detail" id="robot">
+        <div class="container">
+            <div class="project-detail-wrapper">
+                <div class="project-detail-header">
+                    <div class="project-meta">
+                        <span class="project-year"><i class="fas fa-calendar"></i> 2024 - 2025</span>
+                        <span class="project-type"><i class="fas fa-tag"></i> Projet 2ème année BUT GMP</span>
+                        <span class="project-badge-header success">
+                            <i class="fas fa-trophy"></i> Prix de fabrication
+                        </span>
+                    </div>
+                    <h2 class="project-detail-title">Robot Marcheurs 2025</h2>
+                    <p class="project-detail-intro">
+                        Conception et réalisation d'un <strong>robot marcheur quadrupède</strong> (4 pattes avant) équipé d'un <strong>système de tir automatisé</strong>, 
+                        développé en équipe pour le concours national Robot Marcheurs 2025.
+                    </p>
+                    
+                    <div class="team-info" style="background: var(--gray-100); padding: var(--spacing-md); border-radius: 1rem; margin-top: var(--spacing-lg); border-left: 4px solid var(--accent);">
+                        <h4 style="color: var(--gray-900); margin-bottom: var(--spacing-xs); display: flex; align-items: center; gap: 8px;">
+                            <i class="fas fa-users"></i> Équipe projet
+                        </h4>
+                        <p style="color: var(--gray-700); margin-bottom: var(--spacing-sm); font-size: 0.95rem;">
+                            <strong>Membres de l'équipe :</strong><br>
+                            Rémi Prud'homme • Ayoub Ismaïli • Timéo Pincebourde • Kylian Michaud •<br>
+                            Joséphine Gevresse • Amaury Chaumonnot • Rami Lahmer
+                        </p>
+                        <h4 style="color: var(--accent); margin-top: var(--spacing-md); margin-bottom: var(--spacing-xs); display: flex; align-items: center; gap: 8px;">
+                            <i class="fas fa-user-check"></i> Mon rôle dans le projet
+                        </h4>
+                        <ul style="color: var(--gray-700); font-size: 0.95rem; padding-left: var(--spacing-lg); margin: 0;">
+                            <li><strong>Conception mécanique</strong> : design du mécanisme de marche quadrupède</li>
+                            <li><strong>Simulation cinématique et dynamique</strong> : validation du mouvement des pattes</li>
+                            <li><strong>Assemblage CAO</strong> : intégration complète du robot en 3DEXPERIENCE</li>
+                            <li><strong>Usinage de pièces</strong> : fabrication précise en tournage/fraisage CN</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-detail-media">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: var(--spacing-xl); margin-bottom: var(--spacing-xxl);">
+                        <!-- Image 1 : Robot CAO vue principale -->
+                        <div style="position: relative; overflow: hidden; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                            <img src="images/projets/robot/robot-cao-vue-principale.jpg" 
+                                 alt="Modèle CAO complet du robot marcheur - Vue 3DEXPERIENCE" 
+                                 style="width: 100%; height: auto; display: block;">
+                            <div style="position: absolute; bottom: 15px; left: 15px; background: rgba(0, 82, 204, 0.9); color: white; padding: 8px 16px; border-radius: 6px; font-size: 14px; font-weight: 600;">
+                                <i class="fas fa-cube"></i> Modèle CAO 3DEXPERIENCE
+                            </div>
+                        </div>
+                        
+                        <!-- Image 2 : Robot réel final -->
+                        <div style="position: relative; overflow: hidden; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                            <img src="images/projets/robot/robot-reel-final.jpg" 
+                                 alt="Robot marcheur réel final assemblé - Concours 2025" 
+                                 style="width: 100%; height: auto; display: block;">
+                            <div style="position: absolute; bottom: 15px; left: 15px; background: rgba(255, 87, 34, 0.9); color: white; padding: 8px 16px; border-radius: 6px; font-size: 14px; font-weight: 600;">
+                                <i class="fas fa-trophy"></i> Robot Final - Concours 2025
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-detail-content">
+                    <div class="award-banner">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h3>Prix de fabrication obtenu</h3>
+                            <p>Concours national GMP inter-IUT pour la qualité de l'usinage et de la réalisation</p>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3><i class="fas fa-bullseye"></i> Objectifs du projet</h3>
+                        <ul class="project-list">
+                            <li>Concevoir un <strong>robot marcheur quadrupède</strong> (4 pattes avant) capable de se déplacer de manière autonome</li>
+                            <li>Intégrer un <strong>système de tir automatisé</strong> précis et fiable</li>
+                            <li>Respecter le <strong>cahier des charges du concours</strong> Robot Marcheurs 2025 (dimensions, poids, fonctions)</li>
+                            <li>Réaliser l'<strong>usinage de pièces</strong> avec haute qualité de finition</li>
+                            <li>Assembler, régler et tester le robot pour le <strong>concours national</strong></li>
+                            <li>Valider la <strong>cinématique et dynamique</strong> du mécanisme de marche</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h3><i class="fas fa-clipboard-list"></i> Cahier des charges</h3>
+                        
+                        <!-- Informations générales du concours -->
+                        <div style="background: linear-gradient(135deg, #E3F2FD, #BBDEFB); padding: var(--spacing-lg); border-radius: 1rem; border-left: 4px solid var(--primary-blue); margin-bottom: var(--spacing-lg);">
+                            <h4 style="color: var(--primary-blue); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-trophy"></i> Concours Robot Marcheur 2025
+                            </h4>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--spacing-md);">
+                                <div style="background: white; padding: var(--spacing-md); border-radius: 8px;">
+                                    <p style="color: var(--gray-600); font-size: 0.85rem; margin-bottom: 4px;">Thème</p>
+                                    <p style="color: var(--primary-blue); font-weight: 700; font-size: 1.1rem;">Biathlon</p>
+                                </div>
+                                <div style="background: white; padding: var(--spacing-md); border-radius: 8px;">
+                                    <p style="color: var(--gray-600); font-size: 0.85rem; margin-bottom: 4px;">Date</p>
+                                    <p style="color: var(--primary-blue); font-weight: 700; font-size: 1.1rem;">19 juin 2025</p>
+                                </div>
+                                <div style="background: white; padding: var(--spacing-md); border-radius: 8px;">
+                                    <p style="color: var(--gray-600); font-size: 0.85rem; margin-bottom: 4px;">Équipe</p>
+                                    <p style="color: var(--primary-blue); font-weight: 700; font-size: 1.1rem;">6 étudiants max</p>
+                                </div>
+                                <div style="background: white; padding: var(--spacing-md); border-radius: 8px;">
+                                    <p style="color: var(--gray-600); font-size: 0.85rem; margin-bottom: 4px;">Format</p>
+                                    <p style="color: var(--primary-blue); font-weight: 700; font-size: 1.1rem;">10 robots / course</p>
+                                </div>
+                            </div>
+                            <p style="color: var(--gray-700); font-size: 0.9rem; margin-top: var(--spacing-md); padding: var(--spacing-sm); background: rgba(255,255,255,0.6); border-radius: 8px;">
+                                <strong>Concept :</strong> Course de robots marcheurs sur circuit sinueux avec pas de tir. Les robots doivent être capables de marcher et de tirer de manière automatisée, avec une partie électronique minimaliste (pas d'Arduino ni de microcontrôleur complexe).
+                            </p>
+                        </div>
+                        
+                        <!-- Contraintes techniques -->
+                        <div style="background: var(--gray-100); padding: var(--spacing-lg); border-radius: 1rem; border-left: 4px solid #4CAF50; margin-bottom: var(--spacing-lg);">
+                            <h4 style="color: #2E7D32; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-cogs"></i> Contraintes Techniques
+                            </h4>
+                            <ul style="color: var(--gray-700); font-size: 0.95rem; padding-left: var(--spacing-lg); line-height: 1.8;">
+                                <li><strong>Type de locomotion :</strong> Marche mécanique sur 4 pattes avant (quadrupède)</li>
+                                <li><strong>Système de tir :</strong> Automatisé avec précision sur cibles</li>
+                                <li><strong>Circuit :</strong> Parcours sinueux avec 1 ou 2 tours</li>
+                                <li><strong>Pas de tir :</strong> À chaque tour, passage sur zone de tir</li>
+                                <li><strong>Électronique :</strong> Minimaliste (pas d'Arduino, de microcontrôleur complexe)</li>
+                                <li><strong>Autonomie :</strong> Déplacement et tir sans intervention humaine pendant la course</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Critères d'évaluation -->
+                        <div style="background: linear-gradient(135deg, #FFF3E0, #FFE0B2); padding: var(--spacing-lg); border-radius: 1rem; border-left: 4px solid #FF9800;">
+                            <h4 style="color: #E65100; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-star"></i> Critères d'Évaluation
+                            </h4>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md);">
+                                <div style="background: white; padding: var(--spacing-md); border-radius: 8px;">
+                                    <h5 style="color: #FF9800; font-size: 1rem; margin-bottom: var(--spacing-xs);">
+                                        <i class="fas fa-tools"></i> Qualité de Fabrication
+                                    </h5>
+                                    <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                        Précision usinage, finition, assemblage professionnel
+                                    </p>
+                                </div>
+                                <div style="background: white; padding: var(--spacing-md); border-radius: 8px;">
+                                    <h5 style="color: #FF9800; font-size: 1rem; margin-bottom: var(--spacing-xs);">
+                                        <i class="fas fa-check-circle"></i> Fonctionnalité
+                                    </h5>
+                                    <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                        Marche fluide, tir précis, fiabilité du système
+                                    </p>
+                                </div>
+                                <div style="background: white; padding: var(--spacing-md); border-radius: 8px;">
+                                    <h5 style="color: #FF9800; font-size: 1rem; margin-bottom: var(--spacing-xs);">
+                                        <i class="fas fa-lightbulb"></i> Innovation
+                                    </h5>
+                                    <p style="color: var(--gray-600); font-size: 0.9rem;">
+                                        Originalité des solutions techniques, créativité
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Parcours du concours -->
+                        <div style="text-align: center; margin-top: var(--spacing-lg);">
+                            <img src="images/projets/robot/cahier-charges-parcours.jpg" 
+                                 alt="Parcours et cahier des charges du concours Robot Marcheur 2025" 
+                                 style="width: 100%; max-width: 900px; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                            <p style="text-align: center; margin-top: var(--spacing-md); color: var(--gray-700); font-size: 0.95rem;">
+                                <strong>Parcours du concours</strong> - Circuit sinueux avec zones de tir et obstacles
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3><i class="fas fa-cogs"></i> Outils et technologies utilisés</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag"><i class="fas fa-cube"></i> 3DEXPERIENCE</span>
+                            <span class="tech-tag"><i class="fas fa-project-diagram"></i> Simulation cinématique</span>
+                            <span class="tech-tag"><i class="fas fa-wave-square"></i> Simulation dynamique</span>
+                            <span class="tech-tag"><i class="fas fa-industry"></i> Usinage CN</span>
+                            <span class="tech-tag"><i class="fas fa-cog"></i> Tournage conventionnel</span>
+                            <span class="tech-tag"><i class="fas fa-tools"></i> Fraisage conventionnel</span>
+                            <span class="tech-tag"><i class="fas fa-microchip"></i> Arduino</span>
+                            <span class="tech-tag"><i class="fas fa-print"></i> Impression 3D</span>
+                            <span class="tech-tag"><i class="fas fa-ruler-combined"></i> Métrologie</span>
+                        </div>
+                    </div>
+
+                    <!-- ========================================
+                         SECTION ACTUALISÉE 3 SYSTÈMES + 7 IMAGES
+                         ======================================== -->
+
+<!-- ========================================
+     RÉALISATIONS TECHNIQUES - 3 SYSTÈMES
+     ======================================== -->
+
+<!-- Titre principal Réalisations Techniques -->
+<div class="project-section">
+    <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: var(--spacing-lg); color: var(--gray-900);">
+        <i class="fas fa-cogs"></i> Réalisations Techniques
+    </h2>
+    <p style="text-align: center; color: var(--gray-600); font-size: 1.1rem; margin-bottom: var(--spacing-xxl); max-width: 900px; margin-left: auto; margin-right: auto; line-height: 1.8;">
+        Le robot marcheur est composé de <strong>3 systèmes techniques majeurs</strong> conçus, fabriqués et assemblés en équipe. 
+        Chaque système a suivi un <strong>cycle complet de développement</strong> : CAO → Mise en plan → FAO → Fabrication → Validation.
+    </p>
+
+    <!-- Images 1-2 : CEC et Schéma cinématique complet au début du projet -->
+    <div style="margin-bottom: var(--spacing-xxl);">
+        <h3 style="font-size: 1.8rem; margin-bottom: var(--spacing-lg); color: var(--gray-900); text-align: center;">
+            <i class="fas fa-project-diagram"></i> Vue d'ensemble du projet
+        </h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: var(--spacing-xl); margin-bottom: var(--spacing-xl);">
+            <div>
+                <img src="images/projets/robot/cec-schema.jpg" 
+                     alt="CEC - Chaîne d'Énergie et de Communication" 
+                     style="width: 100%; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem; font-weight: 600;">
+                    <i class="fas fa-bolt"></i> CEC - Chaîne d'Énergie et de Communication
+                </p>
+            </div>
+            <div>
+                <img src="images/projets/robot/schema-cinematique-complet.jpg" 
+                     alt="Schéma cinématique complet du robot" 
+                     style="width: 100%; border-radius: 12px; box-shadow: var(--shadow-xl);">
+                <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem; font-weight: 600;">
+                    <i class="fas fa-sitemap"></i> Schéma cinématique complet
+                </p>
+            </div>
+        </div>
+        <!-- Image 7 : Plan d'ensemble -->
+        <div style="text-align: center; margin-top: var(--spacing-xl);">
+            <img src="images/projets/robot/plan-ensemble-robot.jpg" 
+                 alt="Plan d'ensemble du robot marcheur" 
+                 style="width: 100%; max-width: 1000px; border-radius: 12px; box-shadow: var(--shadow-xl);">
+            <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 1.05rem; font-weight: 700;">
+                <i class="fas fa-file-invoice"></i> Plan d'ensemble du robot marcheur
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================
+     SYSTÈME 1 : SYSTÈME DE PROPULSION (MARCHE)
+     ============================================ -->
+<div class="project-section" style="background: var(--gray-100); padding: var(--spacing-xxl); border-radius: 1.5rem; margin-bottom: var(--spacing-xxl);">
+    <h3 style="font-size: 2rem; margin-bottom: var(--spacing-lg); color: var(--gray-900); display: flex; align-items: center; gap: 12px;">
+        <span style="background: var(--accent); color: white; width: 48px; height: 48px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 900;">1</span>
+        <i class="fas fa-walking"></i> Système de Propulsion
+    </h3>
+    <p style="color: var(--gray-600); font-size: 1.05rem; margin-bottom: var(--spacing-xl);">
+        Mécanisme de <strong>marche quadrupède</strong> (4 pattes avant) permettant le déplacement autonome du robot sur le parcours de compétition.
+    </p>
+
+    <!-- Conception mécanique -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-cube"></i> Conception mécanique
+        </h4>
+        <p style="color: var(--gray-700); margin-bottom: var(--spacing-md);">
+            Modélisation 3D complète du système de marche avec <strong>4 pattes avant articulées</strong> et mécanisme de bielle-manivelle.
+        </p>
+        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+            <img src="images/projets/robot/mecanisme-pattes-cao.jpg" 
+                 alt="Mécanisme de pattes - Modèle CAO" 
+                 style="width: 100%; max-width: 800px; border-radius: 12px; box-shadow: var(--shadow-xl);">
+            <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem;">
+                Modélisation CAO 3DEXPERIENCE - Mécanisme de marche quadrupède
+            </p>
+        </div>
+    </div>
+
+    <!-- Mise en plan -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-drafting-compass"></i> Mise en plan - Grande Bielle Ligne
+        </h4>
+        <p style="color: var(--gray-700); margin-bottom: var(--spacing-md);">
+            <strong>Dessin de définition</strong> et <strong>fabrication</strong> de la Grande Bielle Ligne, pièce stratégique du système d'avance.
+        </p>
+        
+        <!-- Grande Bielle - Plan technique -->
+        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+            <img src="images/projets/robot/grande-bielle-plan-technique.jpg" 
+                 alt="Grande Bielle Ligne - Plan technique" 
+                 style="width: 100%; max-width: 900px; border-radius: 12px; box-shadow: var(--shadow-xl);">
+            <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem;">
+                <strong>Grande Bielle Ligne</strong> - Dessin de définition avec cotes et tolérances
+            </p>
+        </div>
+        
+        <!-- Grande Bielle - Usinage atelier et FAO -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: var(--spacing-md); margin-bottom: var(--spacing-md);">
+            <div style="text-align: center;">
+                <img src="images/projets/robot/bielle-usinage-atelier.jpg" 
+                     alt="Grande Bielle - Usinage en atelier" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-600); font-size: 0.9rem;">
+                    Usinage réel en atelier
+                </p>
+            </div>
+            <div style="text-align: center;">
+                <img src="images/projets/robot/bielle-fao-simulation.jpg" 
+                     alt="Grande Bielle - Simulation FAO" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-600); font-size: 0.9rem;">
+                    Simulation FAO du parcours outil
+                </p>
+            </div>
+        </div>
+        
+        <!-- FAO / Contrat de Phase Bielles -->
+        <div style="text-align: center; margin-top: var(--spacing-md);">
+            <img src="images/projets/robot/bielle-contrat-phase.jpg" 
+                 alt="Bielles - Contrat de phase" 
+                 style="width: 100%; max-width: 900px; border-radius: 12px; box-shadow: var(--shadow-xl);">
+            <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem;">
+                <strong>FAO / Contrat de Phase Bielles</strong> - Programmation des opérations d'usinage
+            </p>
+        </div>
+    </div>
+
+    <!-- Fabrication -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-industry"></i> Fabrication - FAO, Usinage CNC, Contrat de phase
+        </h4>
+        
+        <!-- Barre de liaison (autre pièce) -->
+        <div style="background: white; padding: var(--spacing-lg); border-radius: 12px; margin-bottom: var(--spacing-lg); border-left: 4px solid #4CAF50;">
+            <h5 style="color: #2E7D32; font-size: 1.1rem; margin-bottom: var(--spacing-md);">
+                <i class="fas fa-link"></i> Barre de liaison
+            </h5>
+            
+            <!-- Barre de Liaison : FAO & Usinage -->
+            <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm);">
+                Barre de Liaison : FAO & Usinage
+            </h6>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                <div>
+                    <img src="images/projets/robot/barre-liaison-fao-cao.jpg" 
+                         alt="Barre de liaison - FAO CAO" 
+                         style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                    <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.85rem;">
+                        FAO & Programme d'usinage CAO
+                    </p>
+                </div>
+                <div>
+                    <img src="images/projets/robot/barre-liaison-montage-cao.jpg" 
+                         alt="Barre de liaison - Montage CAO" 
+                         style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                    <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.85rem;">
+                        Montage d'usinage CAO
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Barre de Liaison : Contrat de Phase et FAO -->
+            <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm);">
+                Barre de Liaison : Contrat de Phase et FAO
+            </h6>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: var(--spacing-md); margin-bottom: var(--spacing-sm);">
+                <div>
+                    <img src="images/projets/robot/barre-liaison-contrat-phase-doc.jpg" 
+                         alt="Barre de liaison - Contrat de phase" 
+                         style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                    <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.85rem;">
+                        Contrat de phase - Phase N°20
+                    </p>
+                </div>
+                <div>
+                    <img src="images/projets/robot/barre-liaison-usinage-reel.jpg" 
+                         alt="Barre de liaison - Usinage réel" 
+                         style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                    <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.85rem;">
+                        Usinage réel sur table Martyr
+                    </p>
+                </div>
+            </div>
+            <div style="background: #FFF8E1; padding: var(--spacing-sm); border-radius: 6px; margin-top: var(--spacing-sm);">
+                <p style="color: #F57C00; font-size: 0.9rem; margin: 0;">
+                    <i class="fas fa-info-circle"></i> <strong>Remarque :</strong> Optimisation du brut, surépaisseur sur dernière passe. Pas assez de profondeur d'usinage sur la dernière passe détecté.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simulations cinématique & dynamique -->
+    <div>
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-project-diagram"></i> Simulations cinématique & dynamique
+        </h4>
+        <p style="color: var(--gray-700); margin-bottom: var(--spacing-md);">
+            Validation du fonctionnement du robot en <strong>3DEXPERIENCE</strong> avec simulation du mécanisme de marche quadrupède.
+        </p>
+        
+        <!-- Badge En cours de travaux -->
+        <div style="background: linear-gradient(135deg, #FFF8E1, #FFECB3); padding: var(--spacing-xl); border-radius: 12px; text-align: center; border: 3px dashed #FFA726;">
+            <i class="fas fa-hard-hat" style="font-size: 3rem; color: #F57C00; margin-bottom: var(--spacing-md);"></i>
+            <h5 style="color: #F57C00; font-size: 1.3rem; margin-bottom: var(--spacing-sm); font-weight: 700;">
+                🚧 Section en cours de travaux
+            </h5>
+            <p style="color: var(--gray-700); font-size: 1rem; margin: 0;">
+                Les vidéos de simulation cinématique et dynamique seront bientôt disponibles.
+            </p>
+        </div>
+        
+        <div style="background: linear-gradient(135deg, #E3F2FD, #BBDEFB); padding: var(--spacing-lg); border-radius: 8px; margin-top: var(--spacing-lg);">
+            <h5 style="color: var(--primary-blue); margin-bottom: var(--spacing-sm); font-weight: 700;">
+                <i class="fas fa-check-circle"></i> Résultats des simulations
+            </h5>
+            <ul style="color: var(--gray-700); font-size: 0.95rem; margin: 0; padding-left: var(--spacing-lg); line-height: 1.8;">
+                <li><strong>Trajectoires validées</strong> : mouvement fluide des 4 pattes avant</li>
+                <li><strong>Cinématique fonctionnelle</strong> : pas de collision entre pièces</li>
+                <li><strong>Dynamique optimisée</strong> : efforts dans les liaisons acceptables</li>
+                <li><strong>Cycle de marche</strong> : alternance des pattes pour avancer de manière stable</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- ============================
+     SYSTÈME 2 : SYSTÈME DE TIR
+     ============================ -->
+<div class="project-section" style="background: var(--gray-100); padding: var(--spacing-xxl); border-radius: 1.5rem; margin-bottom: var(--spacing-xxl);">
+    <h3 style="font-size: 2rem; margin-bottom: var(--spacing-lg); color: var(--gray-900); display: flex; align-items: center; gap: 12px;">
+        <span style="background: var(--accent); color: white; width: 48px; height: 48px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 900;">2</span>
+        <i class="fas fa-crosshairs"></i> Système de Tir
+    </h3>
+    <p style="color: var(--gray-600); font-size: 1.05rem; margin-bottom: var(--spacing-xl);">
+        Système de <strong>tir automatisé à air comprimé</strong> permettant de lancer des projectiles avec précision sur les cibles.
+    </p>
+
+    <!-- Images 5-6 : Schémas cinématiques système de tir -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-project-diagram"></i> Analyse cinématique du système de tir
+        </h4>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+            <div>
+                <img src="images/projets/robot/schema-cinematique-tir-1.jpg" 
+                     alt="Schéma cinématique système de tir - Vue 1" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.9rem;">
+                    Schéma cinématique - Analyse du mécanisme
+                </p>
+            </div>
+            <div>
+                <img src="images/projets/robot/schema-cinematique-tir-2.jpg" 
+                     alt="Schéma cinématique système de tir - Vue 2" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.9rem;">
+                    Schéma cinématique - Liaisons et degrés de liberté
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Conception mécanique -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-cube"></i> Conception mécanique
+        </h4>
+        <p style="color: var(--gray-700); margin-bottom: var(--spacing-md);">
+            Modélisation du système de tir avec <strong>modification de l'emplacement du support moteur</strong> pour optimiser le centre de gravité.
+        </p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+            <div>
+                <img src="images/projets/robot/systeme-tir-vue1.jpg" 
+                     alt="Système de tir - Vue 1" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.9rem;">
+                    Modification emplacement - Support moteur
+                </p>
+            </div>
+            <div>
+                <img src="images/projets/robot/systeme-tir-vue2.jpg" 
+                     alt="Système de tir - Vue 2" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.9rem;">
+                    Vue détaillée du système de tir
+                </p>
+            </div>
+            <div>
+                <img src="images/projets/robot/systeme-tir-vue3.jpg" 
+                     alt="Système de tir - Vue 3" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.9rem;">
+                    Configuration optimisée du centre de gravité
+                </p>
+            </div>
+        </div>
+        <div style="background: linear-gradient(135deg, #FFF8E1, #FFECB3); padding: var(--spacing-lg); border-radius: 8px;">
+            <h5 style="color: #F57C00; margin-bottom: var(--spacing-sm); font-weight: 700;">
+                <i class="fas fa-tools"></i> Modifications apportées
+            </h5>
+            <ul style="color: var(--gray-700); font-size: 0.95rem; margin: 0; padding-left: var(--spacing-lg);">
+                <li><strong>Suppression du support moteur</strong> initial</li>
+                <li><strong>Orientation du moteur vers le haut</strong></li>
+                <li><strong>Sens de la batterie</strong> optimisé pour l'équilibrage</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Mise en plan -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-drafting-compass"></i> Mise en plan
+        </h4>
+        <p style="color: var(--gray-700); margin-bottom: var(--spacing-md);">
+            <strong>Dessin d'ensemble</strong> du système de tir et <strong>dessin de définition</strong> du support moteur.
+        </p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: var(--spacing-lg);">
+            <div style="text-align: center;">
+                <img src="images/projets/robot/support-moteur-plan-technique.jpg" 
+                     alt="Support moteur - Plan technique" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-xl);">
+                <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem;">
+                    <strong>Support moteur</strong> - Dessin de définition
+                </p>
+            </div>
+            <div style="text-align: center;">
+                <img src="images/projets/robot/support-moteur-contrat-phase.jpg" 
+                     alt="Support moteur - Contrat de phase" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-xl);">
+                <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem;">
+                    <strong>Support moteur</strong> - Contrat de phase
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fabrication -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-industry"></i> Fabrication - FAO, Usinage CNC, Contrat de phase
+        </h4>
+        
+        <!-- Cycle de production : Bloc Système de Tir -->
+        <div style="background: white; padding: var(--spacing-lg); border-radius: 12px; margin-bottom: var(--spacing-lg); border-left: 4px solid var(--primary-blue);">
+            <h5 style="color: var(--primary-blue); font-size: 1.2rem; margin-bottom: var(--spacing-md);">
+                <i class="fas fa-recycle"></i> Cycle de Production : Bloc Système de Tir
+            </h5>
+            <p style="color: var(--gray-700); margin-bottom: var(--spacing-lg); font-style: italic;">
+                Suivi complet du processus de production du bloc de tir, de la conception à la validation finale.
+            </p>
+
+            <!-- Étape 1 : Conception CAO - Pièces séparées -->
+            <div style="margin-bottom: var(--spacing-lg);">
+                <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                    <span style="background: var(--accent); color: white; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 900;">1</span>
+                    Conception CAO - Pièces séparées
+                </h6>
+                <img src="images/projets/robot/bloc-tir-pieces-separees.jpg" 
+                     alt="Bloc tir - Pièces séparées CAO" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg); margin-bottom: var(--spacing-sm);">
+                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                    <strong>Modélisation 3D</strong> - Vue éclatée du système de tir avec toutes les pièces détaillées
+                </p>
+            </div>
+
+            <!-- Étape 2 : Plan d'assemblage -->
+            <div style="margin-bottom: var(--spacing-lg);">
+                <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                    <span style="background: var(--accent); color: white; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 900;">2</span>
+                    Plan d'assemblage
+                </h6>
+                <img src="images/projets/robot/bloc-tir-plan-assemblage.jpg" 
+                     alt="Bloc tir - Plan d'assemblage" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg); margin-bottom: var(--spacing-sm);">
+                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                    <strong>Dessin d'ensemble</strong> avec nomenclature et repères des pièces
+                </p>
+            </div>
+
+            <!-- Étape 3 : Programme d'usinage -->
+            <div style="margin-bottom: var(--spacing-lg);">
+                <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                    <span style="background: var(--accent); color: white; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 900;">3</span>
+                    Programme d'usinage - FAO
+                </h6>
+                <img src="images/projets/robot/bloc-tir-programme-usinage.jpg" 
+                     alt="Bloc tir - Programme d'usinage" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg); margin-bottom: var(--spacing-sm);">
+                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                    <strong>Programmation FAO :</strong> Arborescence des opérations d'usinage (surfaçage, perçage, contournage)
+                </p>
+            </div>
+
+            <!-- Étape 4 : Simulation FAO 3D -->
+            <div style="margin-bottom: var(--spacing-lg);">
+                <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                    <span style="background: var(--accent); color: white; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 900;">4</span>
+                    Simulation FAO 3D
+                </h6>
+                <img src="images/projets/robot/bloc-tir-simulation-fao-3d.jpg" 
+                     alt="Bloc tir - Simulation FAO 3D" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg); margin-bottom: var(--spacing-sm);">
+                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                    <strong>Simulation 3D</strong> du parcours outil et vérification des collisions
+                </p>
+            </div>
+
+            <!-- Étape 5 : Usinage CNC -->
+            <div style="margin-bottom: var(--spacing-lg);">
+                <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                    <span style="background: var(--accent); color: white; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 900;">5</span>
+                    Fabrication - Usinage CNC
+                </h6>
+                <img src="images/projets/robot/bloc-tir-usinage-cnc-1.jpg" 
+                     alt="Bloc tir - Usinage CNC en atelier" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg); margin-bottom: var(--spacing-sm);">
+                <p style="color: var(--gray-600); font-size: 0.9rem;">
+                    <strong>Fabrication réelle en atelier :</strong> Usinage sur fraiseuse CNC avec montage et bridage de la pièce
+                </p>
+            </div>
+
+            <!-- Étape 6 : Résultats finaux -->
+            <div style="margin-bottom: var(--spacing-lg);">
+                <h6 style="color: var(--gray-900); font-weight: 700; margin-bottom: var(--spacing-sm); display: flex; align-items: center; gap: 8px;">
+                    <span style="background: #4CAF50; color: white; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 900;">✓</span>
+                    Pièces finales usinées
+                </h6>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: var(--spacing-md); margin-bottom: var(--spacing-sm);">
+                    <img src="images/projets/robot/bloc-tir-pieces-finales-1.jpg" 
+                         alt="Bloc tir - Pièces finales 1" 
+                         style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                    <img src="images/projets/robot/bloc-tir-pieces-finales-2.jpg" 
+                         alt="Bloc tir - Pièces finales 2" 
+                         style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                </div>
+                <div style="background: linear-gradient(135deg, #E8F5E9, #C8E6C9); padding: var(--spacing-md); border-radius: 8px;">
+                    <p style="color: #2E7D32; font-size: 0.95rem; margin: 0; font-weight: 600;">
+                        <i class="fas fa-check-circle"></i> <strong>Qualité obtenue :</strong> Pièces du système de tir usinées avec précision. 
+                        Finition de qualité, cotes respectées, prêt pour l'assemblage et les tests de tir.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tests -->
+    <div>
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-vial"></i> Tests du système de tir
+        </h4>
+        
+        <!-- Badge En cours de travaux -->
+        <div style="background: linear-gradient(135deg, #FFF8E1, #FFECB3); padding: var(--spacing-xl); border-radius: 12px; text-align: center; border: 3px dashed #FFA726;">
+            <i class="fas fa-hard-hat" style="font-size: 3rem; color: #F57C00; margin-bottom: var(--spacing-md);"></i>
+            <h5 style="color: #F57C00; font-size: 1.3rem; margin-bottom: var(--spacing-sm); font-weight: 700;">
+                🚧 Section en cours de travaux
+            </h5>
+            <p style="color: var(--gray-700); font-size: 1rem; margin: 0;">
+                Les vidéos des tests du système de tir seront bientôt disponibles.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- ==================================
+     SYSTÈME 3 : SYSTÈME DE DIRECTION
+     ================================== -->
+<div class="project-section" style="background: var(--gray-100); padding: var(--spacing-xxl); border-radius: 1.5rem; margin-bottom: var(--spacing-xxl);">
+    <h3 style="font-size: 2rem; margin-bottom: var(--spacing-lg); color: var(--gray-900); display: flex; align-items: center; gap: 12px;">
+        <span style="background: var(--accent); color: white; width: 48px; height: 48px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 900;">3</span>
+        <i class="fas fa-arrows-alt-h"></i> Système de Direction
+    </h3>
+    <p style="color: var(--gray-600); font-size: 1.05rem; margin-bottom: var(--spacing-xl);">
+        Système de <strong>direction mécanique</strong> permettant l'orientation et le contrôle de la trajectoire du robot.
+    </p>
+
+    <!-- Images 3-4 : Schémas cinématiques système de direction (AVANT la section direction) -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-project-diagram"></i> Analyse cinématique du système de direction
+        </h4>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+            <div>
+                <img src="images/projets/robot/schema-cinematique-direction-1.jpg" 
+                     alt="Schéma cinématique système de direction - Vue 1" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.9rem;">
+                    Schéma cinématique - Analyse du mécanisme
+                </p>
+            </div>
+            <div>
+                <img src="images/projets/robot/schema-cinematique-direction-2.jpg" 
+                     alt="Schéma cinématique système de direction - Vue 2" 
+                     style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-lg);">
+                <p style="text-align: center; margin-top: var(--spacing-xs); color: var(--gray-700); font-size: 0.9rem;">
+                    Schéma cinématique - Liaisons et degrés de liberté
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Conception mécanique -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-cube"></i> Conception mécanique
+        </h4>
+        <p style="color: var(--gray-700); margin-bottom: var(--spacing-md);">
+            Modélisation du système de direction avec optimisation de la liaison et du guidage.
+        </p>
+        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+            <img src="images/projets/robot/systeme-direction-cao-final.jpg" 
+                 alt="Système de direction du robot" 
+                 style="width: 100%; max-width: 900px; border-radius: 8px; box-shadow: var(--shadow-xl);">
+            <p style="text-align: center; margin-top: var(--spacing-sm); color: var(--gray-700); font-size: 0.95rem;">
+                <strong>Système de direction</strong> - Configuration finale avec entretoise et goupille
+            </p>
+        </div>
+    </div>
+
+    <!-- Mise en plan -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-drafting-compass"></i> Mise en plan
+        </h4>
+        <p style="color: var(--gray-700);">
+            <strong>Dessin d'ensemble</strong> du système de direction et <strong>dessins de définition</strong> des composants (axes, entretoises, goupilles).
+        </p>
+    </div>
+
+    <!-- Fabrication -->
+    <div>
+        <h4 style="color: var(--gray-900); font-size: 1.4rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-industry"></i> Fabrication - FAO, Usinage CNC
+        </h4>
+        <p style="color: var(--gray-700);">
+            Fabrication des pièces du système de direction en usinage CNC avec contrat de phase et gamme de fabrication.
+        </p>
+    </div>
+</div>
+
+<!-- ======================
+     TESTS & VALIDATION
+     ====================== -->
+<div class="project-section" style="background: linear-gradient(135deg, #E8F5E9, #C8E6C9); padding: var(--spacing-xxl); border-radius: 1.5rem; margin-bottom: var(--spacing-xxl);">
+    <h3 style="font-size: 2rem; margin-bottom: var(--spacing-lg); color: #2E7D32; text-align: center;">
+        <i class="fas fa-vial"></i> Tests & Validation sur concours
+    </h3>
+    <p style="text-align: center; color: var(--gray-700); font-size: 1.05rem; margin-bottom: var(--spacing-xl);">
+        Phase finale de tests en conditions réelles lors du <strong>concours Robot Marcheurs 2025</strong>.
+    </p>
+
+    <!-- Test système d'avance -->
+    <div style="margin-bottom: var(--spacing-xl);">
+        <h4 style="color: #2E7D32; font-size: 1.3rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-walking"></i> Test du système d'avance
+        </h4>
+        
+        <!-- Badge En cours de travaux -->
+        <div style="background: linear-gradient(135deg, #FFF8E1, #FFECB3); padding: var(--spacing-xl); border-radius: 12px; text-align: center; border: 3px dashed #FFA726;">
+            <i class="fas fa-hard-hat" style="font-size: 3rem; color: #F57C00; margin-bottom: var(--spacing-md);"></i>
+            <h5 style="color: #F57C00; font-size: 1.3rem; margin-bottom: var(--spacing-sm); font-weight: 700;">
+                🚧 Section en cours de travaux
+            </h5>
+            <p style="color: var(--gray-700); font-size: 1rem; margin: 0;">
+                Les vidéos des tests du système d'avance seront bientôt disponibles.
+            </p>
+        </div>
+        
+        <div style="background: #FFF8E1; padding: var(--spacing-lg); border-radius: 8px; border-left: 4px solid #FFA726; margin-top: var(--spacing-md);">
+            <h5 style="color: #F57C00; margin-bottom: var(--spacing-sm); font-weight: 700;">
+                <i class="fas fa-exclamation-triangle"></i> Problème identifié
+            </h5>
+            <p style="color: var(--gray-700); font-size: 0.95rem; margin: 0;">
+                <strong>Courroie pas correcte</strong> : détection d'un défaut de courroie lors des tests de marche. 
+                Réglage et ajustement effectués pour optimiser le système d'avance.
+            </p>
+        </div>
+    </div>
+
+    <!-- Photo équipe -->
+    <div>
+        <h4 style="color: #2E7D32; font-size: 1.3rem; margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: 8px; justify-content: center;">
+            <i class="fas fa-users"></i> L'équipe au concours
+        </h4>
+        <div style="text-align: center; margin-bottom: var(--spacing-md);">
+            <img src="images/projets/robot/conclusion-equipe-finale.jpg" 
+                 alt="Photo de l'équipe au concours Robot Marcheurs 2025" 
+                 style="width: 100%; max-width: 900px; border-radius: 8px; box-shadow: var(--shadow-xl);">
+        </div>
+        <div style="background: white; padding: var(--spacing-xl); border-radius: 8px; text-align: center;">
+            <p style="color: var(--gray-700); font-size: 1.05rem; margin: 0; line-height: 1.8; font-style: italic;">
+                <i class="fas fa-quote-left" style="color: #4CAF50; margin-right: 8px;"></i>
+                "Ce projet nous a permis de mettre en pratique les compétences acquises en BUT GMP 1, de la 
+                conception à la fabrication du robot marcheur. Nous avons traversé toutes les étapes du 
+                développement produit : conception 3D, choix des matériaux, usinage, assemblage et mise en service."
+                <i class="fas fa-quote-right" style="color: #4CAF50; margin-left: 8px;"></i>
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- ========================================
+     FIN SECTION RÉALISATIONS TECHNIQUES 3 SYSTÈMES
+     ======================================== -->
+
+                    <div class="project-section">
+                        <h3><i class="fas fa-trophy"></i> Résultats</h3>
+                        <div class="results-box success">
+                            <div class="result-highlight">
+                                <i class="fas fa-medal"></i>
+                                <div>
+                                    <h4>🏆 Prix de fabrication - Robot Marcheurs 2025</h4>
+                                    <p>
+                                        <strong>Reconnaissance par le jury national</strong> pour la qualité exceptionnelle de l'usinage et de la précision de fabrication. 
+                                        Ce prix valorise l'excellence technique en production mécanique et le savoir-faire en tournage/fraisage de précision.
+                                    </p>
+                                </div>
+                            </div>
+                            <p style="margin-top: var(--spacing-md); color: var(--gray-700);">
+                                <strong>Points clés validés :</strong><br>
+                                ✅ <strong>Robot marcheur quadrupède</strong> fonctionnel avec 4 pattes avant<br>
+                                ✅ <strong>Système de tir automatisé</strong> précis et fiable<br>
+                                ✅ <strong>Simulations cinématique et dynamique</strong> réussies<br>
+                                ✅ <strong>Usinage de haute précision</strong> reconnu au concours national<br>
+                                ✅ <strong>Assemblage complexe</strong> mécanique + électronique + automatisme<br>
+                                ✅ <strong>Respect du cahier des charges</strong> du concours Robot Marcheurs 2025
+                            </p>
+                            <p class="result-note">
+                                <i class="fas fa-lightbulb"></i> 
+                                Ce projet démontre la capacité à mener un projet complet de A à Z : 
+                                conception, fabrication, programmation, assemblage et validation sur concours national.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3><i class="fas fa-cube"></i> Modèle CAO 3D - Vue d'ensemble</h3>
+                        <p style="color: var(--gray-600); margin-bottom: var(--spacing-md); text-align: center;">
+                            Modélisation complète du robot marcheur dans <strong>3DEXPERIENCE</strong> avec vue détaillée des assemblages mécaniques.
+                        </p>
+                        <div style="text-align: center;">
+                            <img src="images/projets/robot/robot-cao-360-vue.jpg" 
+                                 alt="Modèle CAO 3D - Vue 360° du robot marcheur" 
+                                 style="width: 100%; max-width: 1000px; border-radius: 12px; box-shadow: var(--shadow-xl); margin-bottom: var(--spacing-md);">
+                            <div style="background: linear-gradient(135deg, #E3F2FD, #BBDEFB); padding: var(--spacing-lg); border-radius: 12px; max-width: 1000px; margin: 0 auto;">
+                                <p style="color: var(--gray-700); font-size: 0.95rem; margin: 0;">
+                                    <i class="fas fa-info-circle" style="color: var(--primary-blue);"></i> 
+                                    <strong>Vue d'assemblage 3DEXPERIENCE</strong> : Cette image montre le modèle CAO complet avec :
+                                </p>
+                                <ul style="color: var(--gray-700); font-size: 0.9rem; margin-top: var(--spacing-sm); padding-left: var(--spacing-xl); text-align: left;">
+                                    <li><strong>Système de propulsion</strong> : Mécanisme de marche quadrupède visible au centre</li>
+                                    <li><strong>Roues motrices</strong> (bleu) : Entraînement du robot</li>
+                                    <li><strong>Système de tir</strong> (haut) : Canon automatisé avec mécanisme de lancement</li>
+                                    <li><strong>Éléments de structure</strong> (gris) : Châssis et supports mécaniques</li>
+                                    <li><strong>Composants de transmission</strong> (magenta/noir) : Liaisons et actionneurs</li>
+                                </ul>
+                                <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: var(--spacing-sm); font-style: italic;">
+                                    💡 Une vidéo à 360° de ce modèle CAO sera ajoutée prochainement pour une visualisation interactive complète.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Intéressé par ces projets ?</h2>
+                <p>Découvrez-en plus sur mon parcours et mes compétences</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-envelope"></i> Me contacter
+                    </a>
+                    <a href="index.html" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-arrow-left"></i> Retour à l'accueil
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Rami Lahmer</h4>
+                    <p>Étudiant BUT GMP option SNRV<br>Apprenti chez Safran Electrical Power</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="index.html#experience">Expérience</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>
+                        <i class="fas fa-envelope"></i> rami_lahmer@yahoo.fr<br>
+                        <i class="fas fa-map-marker-alt"></i> Cergy, France<br>
+                        <i class="fas fa-phone"></i> 07 66 72 81 73
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Réseaux</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/rami-lahmer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:rami_lahmer@yahoo.fr" aria-label="Email" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+33766728173" aria-label="Téléphone" title="Téléphone">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rami Lahmer. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
